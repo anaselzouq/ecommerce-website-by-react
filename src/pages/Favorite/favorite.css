@@ -1,0 +1,34 @@
+.favorites-page .products {
+	display: flex;
+	align-content: center;
+	padding-top: 2rem;
+	flex-wrap: wrap;
+	gap: 1rem;
+}
+
+.favorites-page .product {
+	width: 250px;
+}
+
+.favorites-page .content {
+	position: relative;
+	margin-bottom: 1rem;
+	border-bottom: 1px solid var(--border_color);
+	padding: 15px 20px 20px 0;
+}
+
+.favorites-page .content::after {
+	content: "";
+	position: absolute;
+	bottom: -1px;
+	width: 100px;
+	height: 2px;
+	background-color: var(--main_color);
+}
+
+.favorites-page .content .title {
+	font-size: 30px;
+	color: var(--main_color);
+	margin-bottom: 0.5rem;
+	text-transform: capitalize;
+}

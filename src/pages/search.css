@@ -1,0 +1,11 @@
+.not-found {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.not-found p {
+   color: 	#ff3333;
+   font-width: bold;
+   font-size: 50px;
+}
